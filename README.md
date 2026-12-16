@@ -68,32 +68,7 @@ I'm a **Backend & AI Engineer** with **2 years of experience** building scalable
 
 ---
 
-## GitHub Stats
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=tejkiranyenugunti-spec&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="180"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejkiranyenugunti-spec&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="180"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=tejkiranyenugunti-spec&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-</div>
-
----
-
-## GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=tejkiranyenugunti-spec&theme=onedark&no-frame=true&column=7&margin-w=4" alt="GitHub Trophies"/>
-
-</div>
-
----
 
 ## Let's Connect!
 
